@@ -1,0 +1,12 @@
+body{
+  font-family: Arial;
+  margin: 20px;
+  background: #f6f6f6;
+}
+h1{
+  color: #222;
+}
+p{
+  color: #444;
+  line-height: 1.4;
+}
